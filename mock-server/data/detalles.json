@@ -1,0 +1,94 @@
+[
+  {
+    "entrenamientoId": 1,
+    "objetivo": "Resistencia aeróbica",
+    "equipamiento": ["Zapatillas de running", "Reloj o app de seguimiento"],
+    "ejercicios": [
+      { "id": "1-1", "nombre": "Caminata rápida de calentamiento", "series": 1, "repeticiones": null, "duracionSegundos": 300, "descansoSegundos": 0, "calorias": 25, "musculos": ["Piernas"] },
+      { "id": "1-2", "nombre": "Trote continuo", "series": 1, "repeticiones": null, "duracionSegundos": 1500, "descansoSegundos": 60, "calorias": 260, "musculos": ["Piernas", "Corazón"] },
+      { "id": "1-3", "nombre": "Zancadas dinámicas", "series": 2, "repeticiones": 12, "duracionSegundos": null, "descansoSegundos": 30, "calorias": 20, "musculos": ["Cuádriceps", "Glúteos"] },
+      { "id": "1-4", "nombre": "Vuelta a la calma y estiramiento", "series": 1, "repeticiones": null, "duracionSegundos": 300, "descansoSegundos": 0, "calorias": 15, "musculos": ["Cuerpo completo"] }
+    ]
+  },
+  {
+    "entrenamientoId": 2,
+    "objetivo": "Fuerza e hipertrofia",
+    "equipamiento": ["Mancuernas", "Banco plano", "Barra de dominadas"],
+    "ejercicios": [
+      { "id": "2-1", "nombre": "Press de banca con mancuernas", "series": 4, "repeticiones": 10, "duracionSegundos": null, "descansoSegundos": 90, "calorias": 60, "musculos": ["Pecho", "Tríceps"] },
+      { "id": "2-2", "nombre": "Remo con mancuerna a una mano", "series": 4, "repeticiones": 12, "duracionSegundos": null, "descansoSegundos": 60, "calorias": 55, "musculos": ["Espalda", "Bíceps"] },
+      { "id": "2-3", "nombre": "Press militar sentado", "series": 3, "repeticiones": 10, "duracionSegundos": null, "descansoSegundos": 75, "calorias": 45, "musculos": ["Hombros"] },
+      { "id": "2-4", "nombre": "Dominadas asistidas", "series": 3, "repeticiones": 8, "duracionSegundos": null, "descansoSegundos": 90, "calorias": 50, "musculos": ["Espalda", "Bíceps"] },
+      { "id": "2-5", "nombre": "Curl de bíceps alterno", "series": 3, "repeticiones": 12, "duracionSegundos": null, "descansoSegundos": 45, "calorias": 30, "musculos": ["Bíceps"] }
+    ]
+  },
+  {
+    "entrenamientoId": 3,
+    "objetivo": "Pérdida de grasa",
+    "equipamiento": ["Colchoneta", "Cronómetro"],
+    "ejercicios": [
+      { "id": "3-1", "nombre": "Burpees", "series": 5, "repeticiones": null, "duracionSegundos": 40, "descansoSegundos": 20, "calorias": 70, "musculos": ["Cuerpo completo"] },
+      { "id": "3-2", "nombre": "Mountain climbers", "series": 5, "repeticiones": null, "duracionSegundos": 40, "descansoSegundos": 20, "calorias": 55, "musculos": ["Core", "Hombros"] },
+      { "id": "3-3", "nombre": "Sentadilla con salto", "series": 5, "repeticiones": null, "duracionSegundos": 40, "descansoSegundos": 20, "calorias": 60, "musculos": ["Piernas", "Glúteos"] },
+      { "id": "3-4", "nombre": "Jumping jacks", "series": 5, "repeticiones": null, "duracionSegundos": 40, "descansoSegundos": 20, "calorias": 45, "musculos": ["Cuerpo completo"] },
+      { "id": "3-5", "nombre": "Plancha con toque de hombros", "series": 4, "repeticiones": 20, "duracionSegundos": null, "descansoSegundos": 20, "calorias": 30, "musculos": ["Core"] }
+    ]
+  },
+  {
+    "entrenamientoId": 4,
+    "objetivo": "Flexibilidad y relajación",
+    "equipamiento": ["Mat de yoga", "Bloque de yoga"],
+    "ejercicios": [
+      { "id": "4-1", "nombre": "Saludo al sol", "series": 3, "repeticiones": 5, "duracionSegundos": null, "descansoSegundos": 30, "calorias": 40, "musculos": ["Cuerpo completo"] },
+      { "id": "4-2", "nombre": "Perro boca abajo", "series": 3, "repeticiones": null, "duracionSegundos": 60, "descansoSegundos": 20, "calorias": 20, "musculos": ["Isquiotibiales", "Hombros"] },
+      { "id": "4-3", "nombre": "Postura del guerrero II", "series": 2, "repeticiones": null, "duracionSegundos": 45, "descansoSegundos": 15, "calorias": 18, "musculos": ["Piernas", "Core"] },
+      { "id": "4-4", "nombre": "Pinza sentada", "series": 2, "repeticiones": null, "duracionSegundos": 60, "descansoSegundos": 15, "calorias": 12, "musculos": ["Isquiotibiales", "Espalda baja"] },
+      { "id": "4-5", "nombre": "Postura del niño", "series": 1, "repeticiones": null, "duracionSegundos": 120, "descansoSegundos": 0, "calorias": 10, "musculos": ["Espalda"] }
+    ]
+  },
+  {
+    "entrenamientoId": 5,
+    "objetivo": "Fuerza del tren inferior",
+    "equipamiento": ["Barra", "Discos", "Mancuernas"],
+    "ejercicios": [
+      { "id": "5-1", "nombre": "Sentadilla con barra", "series": 4, "repeticiones": 10, "duracionSegundos": null, "descansoSegundos": 120, "calorias": 80, "musculos": ["Cuádriceps", "Glúteos"] },
+      { "id": "5-2", "nombre": "Peso muerto rumano", "series": 4, "repeticiones": 10, "duracionSegundos": null, "descansoSegundos": 90, "calorias": 70, "musculos": ["Isquiotibiales", "Glúteos"] },
+      { "id": "5-3", "nombre": "Estocadas caminando", "series": 3, "repeticiones": 12, "duracionSegundos": null, "descansoSegundos": 60, "calorias": 55, "musculos": ["Cuádriceps", "Glúteos"] },
+      { "id": "5-4", "nombre": "Hip thrust", "series": 3, "repeticiones": 12, "duracionSegundos": null, "descansoSegundos": 60, "calorias": 45, "musculos": ["Glúteos"] },
+      { "id": "5-5", "nombre": "Elevación de talones", "series": 3, "repeticiones": 15, "duracionSegundos": null, "descansoSegundos": 45, "calorias": 20, "musculos": ["Pantorrillas"] }
+    ]
+  },
+  {
+    "entrenamientoId": 6,
+    "objetivo": "Capacidad cardiovascular",
+    "equipamiento": ["Bicicleta estática", "Toalla", "Botella de agua"],
+    "ejercicios": [
+      { "id": "6-1", "nombre": "Pedaleo suave de calentamiento", "series": 1, "repeticiones": null, "duracionSegundos": 480, "descansoSegundos": 0, "calorias": 50, "musculos": ["Piernas"] },
+      { "id": "6-2", "nombre": "Subida con resistencia alta", "series": 4, "repeticiones": null, "duracionSegundos": 240, "descansoSegundos": 60, "calorias": 180, "musculos": ["Cuádriceps", "Glúteos"] },
+      { "id": "6-3", "nombre": "Sprint en llano", "series": 6, "repeticiones": null, "duracionSegundos": 30, "descansoSegundos": 60, "calorias": 90, "musculos": ["Piernas", "Corazón"] },
+      { "id": "6-4", "nombre": "Pedaleo de recuperación", "series": 1, "repeticiones": null, "duracionSegundos": 300, "descansoSegundos": 0, "calorias": 30, "musculos": ["Piernas"] }
+    ]
+  },
+  {
+    "entrenamientoId": 7,
+    "objetivo": "Acondicionamiento rápido",
+    "equipamiento": ["Colchoneta", "Temporizador Tabata"],
+    "ejercicios": [
+      { "id": "7-1", "nombre": "Sentadillas", "series": 8, "repeticiones": null, "duracionSegundos": 20, "descansoSegundos": 10, "calorias": 45, "musculos": ["Piernas"] },
+      { "id": "7-2", "nombre": "Flexiones de brazos", "series": 8, "repeticiones": null, "duracionSegundos": 20, "descansoSegundos": 10, "calorias": 40, "musculos": ["Pecho", "Tríceps"] },
+      { "id": "7-3", "nombre": "Skipping alto", "series": 8, "repeticiones": null, "duracionSegundos": 20, "descansoSegundos": 10, "calorias": 55, "musculos": ["Piernas", "Corazón"] },
+      { "id": "7-4", "nombre": "Abdominales bicicleta", "series": 8, "repeticiones": null, "duracionSegundos": 20, "descansoSegundos": 10, "calorias": 35, "musculos": ["Core"] }
+    ]
+  },
+  {
+    "entrenamientoId": 8,
+    "objetivo": "Recuperación activa",
+    "equipamiento": ["Colchoneta", "Rodillo de espuma"],
+    "ejercicios": [
+      { "id": "8-1", "nombre": "Círculos de cadera y hombros", "series": 2, "repeticiones": 10, "duracionSegundos": null, "descansoSegundos": 15, "calorias": 10, "musculos": ["Cadera", "Hombros"] },
+      { "id": "8-2", "nombre": "Gato-camello", "series": 2, "repeticiones": 10, "duracionSegundos": null, "descansoSegundos": 15, "calorias": 8, "musculos": ["Espalda"] },
+      { "id": "8-3", "nombre": "Estiramiento de cuádriceps de pie", "series": 2, "repeticiones": null, "duracionSegundos": 45, "descansoSegundos": 10, "calorias": 6, "musculos": ["Cuádriceps"] },
+      { "id": "8-4", "nombre": "Liberación con rodillo", "series": 1, "repeticiones": null, "duracionSegundos": 300, "descansoSegundos": 0, "calorias": 20, "musculos": ["Piernas", "Espalda"] }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+*.log
+.DS_Store
+nbproject/private/

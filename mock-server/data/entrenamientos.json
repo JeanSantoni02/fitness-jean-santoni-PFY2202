@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Carrera continua 5K",
+    "categoria": "Cardio",
+    "duracion": 35,
+    "nivel": "Principiante",
+    "emoji": "🏃",
+    "entrenador": "Camila Rojas",
+    "descripcion": "Trote a ritmo constante para mejorar la resistencia aeróbica y completar tus primeros 5 kilómetros."
+  },
+  {
+    "id": 2,
+    "titulo": "Fuerza tren superior",
+    "categoria": "Fuerza",
+    "duracion": 50,
+    "nivel": "Intermedio",
+    "emoji": "💪",
+    "entrenador": "Diego Muñoz",
+    "descripcion": "Rutina de pecho, espalda, hombros y brazos con mancuernas para ganar fuerza y masa muscular."
+  },
+  {
+    "id": 3,
+    "titulo": "HIIT quema grasa",
+    "categoria": "HIIT",
+    "duracion": 25,
+    "nivel": "Avanzado",
+    "emoji": "🔥",
+    "entrenador": "Valentina Soto",
+    "descripcion": "Intervalos de alta intensidad con peso corporal para elevar el gasto calórico en poco tiempo."
+  },
+  {
+    "id": 4,
+    "titulo": "Yoga para la flexibilidad",
+    "categoria": "Flexibilidad",
+    "duracion": 40,
+    "nivel": "Principiante",
+    "emoji": "🧘",
+    "entrenador": "Isidora Fuentes",
+    "descripcion": "Secuencia de posturas para estirar cadenas musculares, mejorar la postura y reducir el estrés."
+  },
+  {
+    "id": 5,
+    "titulo": "Piernas y glúteos",
+    "categoria": "Fuerza",
+    "duracion": 45,
+    "nivel": "Intermedio",
+    "emoji": "🦵",
+    "entrenador": "Diego Muñoz",
+    "descripcion": "Sentadillas, estocadas y peso muerto para fortalecer el tren inferior y mejorar la estabilidad."
+  },
+  {
+    "id": 6,
+    "titulo": "Ciclismo indoor",
+    "categoria": "Cardio",
+    "duracion": 45,
+    "nivel": "Intermedio",
+    "emoji": "🚴",
+    "entrenador": "Camila Rojas",
+    "descripcion": "Sesión en bicicleta estática con subidas y sprints para fortalecer el corazón y las piernas."
+  },
+  {
+    "id": 7,
+    "titulo": "Tabata express",
+    "categoria": "HIIT",
+    "duracion": 20,
+    "nivel": "Intermedio",
+    "emoji": "⏱️",
+    "entrenador": "Valentina Soto",
+    "descripcion": "Bloques Tabata de 20 segundos de trabajo y 10 de descanso para entrenar cuando tienes poco tiempo."
+  },
+  {
+    "id": 8,
+    "titulo": "Movilidad y estiramientos",
+    "categoria": "Flexibilidad",
+    "duracion": 20,
+    "nivel": "Principiante",
+    "emoji": "🤸",
+    "entrenador": "Isidora Fuentes",
+    "descripcion": "Rutina suave de movilidad articular y estiramientos, ideal para los días de recuperación."
+  }
+]
